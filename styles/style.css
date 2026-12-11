@@ -1,0 +1,38 @@
+/*
+Encabezado
+*/
+header {
+    background-color: white; /*Color del fondo*/
+
+    /*Distribución de elementos*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /*Espaciado*/
+    padding: 15px;
+}
+
+/*Imagen del logo, 
+ponemos primero la etiqueta donde esta dentro img*/
+header img {
+    width: 65px;
+    height: auto;
+}
+
+/*Navegación*/
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/*Enlaces del navegador*/
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/*
+Pie de página
+*/
