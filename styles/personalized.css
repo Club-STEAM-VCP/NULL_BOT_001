@@ -1,11 +1,34 @@
-/*Sección 01 -- Estilo BENTO*/
-/* Título */
+
+/*
+INTRODUCCIÓN
+Distribución en dos columnas con Flexbox
+*/
+
+#intro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+}
+
+.intro-text,
+.intro-image {
+    width: 50%;
+}
+
+
+/*
+SECCIÓN 01 - LA IDEA
+Distribución BENTO con CSS Grid
+*/
+
+/*Título*/
 .idea-title {
     text-align: center;
     padding: 20px;
 }
 
-/* Distribución de las tarjetas */
+/*Distribución de las tarjetas*/
 .idea-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -13,13 +36,13 @@
     gap: 20px;
 }
 
-/* Estilo general */
+/*Estilo general*/
 .idea-card {
     padding: 30px;
     border-radius: 15px;
 }
 
-/* Posición de cada tarjeta */
+/*Posición de cada tarjeta*/
 .idea-origin {
     grid-column: 1;
     grid-row: 1;
@@ -29,11 +52,395 @@
 .idea-problem {
     grid-column: 1;
     grid-row: 2;
-    background-color: blue;
+    background-color: lightblue;
 }
 
 .idea-inspiration {
     grid-column: 2;
     grid-row: 1 / 3;
-    background-color: brown;
+    background-color: burlywood;
+}
+
+.idea-inspiration img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/*
+SECCIÓN 02 - FUNCIONAMIENTO
+Distribución con Flexbox
+*/
+
+/*Título*/
+.function-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/*Descripción general*/
+.function-description {
+    background-color: #e8edf2;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+/*Etapas del funcionamiento*/
+.function-steps {
+    display: flex;
+    gap: 20px;
+}
+
+/*Cada etapa*/
+.function-step {
+    flex: 1;
+    padding: 25px;
+    background-color: #dce9f4;
+    border-radius: 12px;
+}
+
+.function-step span {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/*
+SECCIÓN 03 - MATERIALES
+Distribución con CSS Grid
+*/
+
+/*Título*/
+.materials-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/*Cuadrícula de materiales*/
+.materials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/*Tarjetas*/
+.materials-card {
+    padding: 25px;
+    background-color: #f5e6d5;
+    border-radius: 12px;
+}
+
+/*Imagen de materiales*/
+.materials-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/*
+SECCIÓN 04 - GALERÍA
+Flexbox con flex-wrap
+*/
+
+/*Título*/
+.gallery-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/*Distribución de las fotografías*/
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/*Imágenes*/
+.gallery-grid img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/*
+SECCIÓN 05 - TUTORIAL
+Pasos organizados verticalmente
+*/
+
+/*Título*/
+.tutorial-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/*Cada paso*/
+.tutorial-step {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #eee7f4;
+    border-radius: 12px;
+}
+
+/*Número del paso*/
+.tutorial-number {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/*Texto*/
+.tutorial-text {
+    flex: 1;
+}
+
+/*Imagen*/
+.tutorial-image {
+    width: 30%;
+}
+
+.tutorial-image img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/*
+SECCIÓN 06 - CÓDIGO
+Contenido centrado
+*/
+
+/*Título*/
+.code-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/*Contenido*/
+.code-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+/*Descripción*/
+.code-description {
+    text-align: center;
+}
+
+/*Ejemplo de código*/
+.code-example {
+    margin: 25px 0;
+}
+
+.code-example pre {
+    background-color: #252a34;
+    color: white;
+}
+
+/*Enlaces*/
+.code-links {
+    text-align: center;
+    padding: 25px;
+    background-color: #e1ebeb;
+    border-radius: 12px;
+}
+
+.code-links a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #8caeae;
+    color: white;
+    border-radius: 8px;
+}
+
+
+/*
+SECCIÓN 07 - APRENDIZAJE
+Diseño editorial con texto
+*/
+
+/*Título*/
+.learning-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/*Contenido*/
+.learning-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+/*Separación de preguntas*/
+.learning-content h3 {
+    margin-top: 30px;
+}
+
+
+/*
+SECCIÓN 08 - MEJORAS
+Comparación en dos columnas
+*/
+
+/*Título*/
+.improvements-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/*Distribución*/
+.improvements-grid {
+    display: flex;
+    gap: 20px;
+}
+
+/*Bloques*/
+.improvement-before,
+.improvement-after {
+    flex: 1;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.improvement-before {
+    background-color: #e9e4d5;
+}
+
+.improvement-after {
+    background-color: #dce9f4;
+}
+
+
+/*
+SECCIÓN 09 - AGRADECIMIENTOS
+Texto centrado
+*/
+
+.thanks-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+
+/*
+SECCIÓN 10 - EXTRAS
+Contenido destacado
+*/
+
+/*Título*/
+.extra-title {
+    text-align: center;
+}
+
+/*Contenido*/
+.extra-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    padding: 25px;
+    background-color: #e8edf2;
+    border-radius: 12px;
+}
+
+/*Enlace al video*/
+.extra-content a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #8caeae;
+    color: white;
+    border-radius: 8px;
+}
+
+
+/*
+ADAPTACIÓN A CELULARES
+*/
+
+@media (max-width: 768px) {
+
+    /*Encabezado*/
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /*Introducción*/
+    #intro {
+        flex-direction: column;
+    }
+
+    .intro-text,
+    .intro-image {
+        width: 100%;
+    }
+
+    /*Funcionamiento*/
+    .function-steps {
+        flex-direction: column;
+    }
+
+    /*Tutorial*/
+    .tutorial-step {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tutorial-image {
+        width: 100%;
+    }
+
+    /*Mejoras*/
+    .improvements-grid {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /*Espaciado*/
+    section {
+        padding: 20px;
+    }
+
+    /*Idea*/
+    .idea-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .idea-origin,
+    .idea-problem,
+    .idea-inspiration {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    /*Materiales*/
+    .materials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /*Galería*/
+    .gallery-grid img {
+        width: 100%;
+    }
 }

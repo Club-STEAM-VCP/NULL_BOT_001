@@ -1,8 +1,42 @@
+
 /*
-Encabezado
+ESTILOS GENERALES
 */
+
+/*Configuración de toda la página*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/*Títulos*/
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/*Párrafos*/
+p {
+    line-height: 1.6;
+}
+
+/*Imágenes*/
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/*Enlaces*/
+a {
+    text-decoration: none;
+}
+
+
+/*
+ENCABEZADO
+*/
+
 header {
-    background-color: white; /*Color del fondo*/
+    background-color: white;
 
     /*Distribución de elementos*/
     display: flex;
@@ -13,8 +47,7 @@ header {
     padding: 15px;
 }
 
-/*Imagen del logo, 
-ponemos primero la etiqueta donde esta dentro img*/
+/*Imagen del logo*/
 header img {
     width: 65px;
     height: auto;
@@ -30,12 +63,13 @@ nav {
 /*Enlaces del navegador*/
 nav a {
     color: blue;
-    text-decoration: none;
 }
 
+
 /*
-Pie de página
+PIE DE PÁGINA
 */
+
 footer {
     background-color: white;
     color: pink;
@@ -43,37 +77,34 @@ footer {
     padding: 25px;
 }
 
-/*Secciónes! Revisar documentación para entender como replicarlas y adaptarlas a nuestro proyecto*/
 
-/*Introducción: distribución dos columnas*/
-#intro {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 40px;
-}
+/*
+ESTILOS GENERALES DE LAS SECCIONES
+*/
 
-.intro-text,
-.intro-image {
-    width: 50%;
-}
-
-/*Sección 01 - La Idea*/
-
-#01 {
+/*Espaciado general*/
+section {
     padding: 40px;
 }
 
-#01  h3 { /*Títulos dentro de 01*/
-    margin-bottom: 15px;
+/*Títulos de las secciones*/
+section h2 {
+    margin-bottom: 20px;
 }
 
-#01 p { /*Textos dentro de 01*/
-    line-height: 1.6;
+/*Listas*/
+ul {
+    padding-left: 20px;
+    line-height: 1.8;
 }
 
-#01 img { /*Imagen de 01*/
-    width: 100%;
-    height: auto;
-    border-radius: 10px; /*Borde redondeado*/
+/*Fragmentos de código*/
+pre {
+    overflow-x: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+code {
+    font-family: monospace;
 }
