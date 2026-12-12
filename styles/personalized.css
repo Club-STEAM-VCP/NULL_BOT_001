@@ -1,0 +1,39 @@
+/*Sección 01 -- Estilo BENTO*/
+/* Título */
+.idea-title {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Distribución de las tarjetas */
+.idea-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Estilo general */
+.idea-card {
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* Posición de cada tarjeta */
+.idea-origin {
+    grid-column: 1;
+    grid-row: 1;
+    background-color: bisque;
+}
+
+.idea-problem {
+    grid-column: 1;
+    grid-row: 2;
+    background-color: blue;
+}
+
+.idea-inspiration {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    background-color: brown;
+}

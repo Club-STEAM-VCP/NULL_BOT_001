@@ -36,3 +36,44 @@ nav a {
 /*
 Pie de página
 */
+footer {
+    background-color: white;
+    color: pink;
+    text-align: center;
+    padding: 25px;
+}
+
+/*Secciónes! Revisar documentación para entender como replicarlas y adaptarlas a nuestro proyecto*/
+
+/*Introducción: distribución dos columnas*/
+#intro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+}
+
+.intro-text,
+.intro-image {
+    width: 50%;
+}
+
+/*Sección 01 - La Idea*/
+
+#01 {
+    padding: 40px;
+}
+
+#01  h3 { /*Títulos dentro de 01*/
+    margin-bottom: 15px;
+}
+
+#01 p { /*Textos dentro de 01*/
+    line-height: 1.6;
+}
+
+#01 img { /*Imagen de 01*/
+    width: 100%;
+    height: auto;
+    border-radius: 10px; /*Borde redondeado*/
+}
