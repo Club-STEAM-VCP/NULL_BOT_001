@@ -322,50 +322,6 @@ Comparación en dos columnas
     background-color: #dce9f4;
 }
 
-
-/*
-SECCIÓN 09 - AGRADECIMIENTOS
-Texto centrado
-*/
-
-.thanks-content {
-    max-width: 750px;
-    margin: auto;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-
-/*
-SECCIÓN 10 - EXTRAS
-Contenido destacado
-*/
-
-/*Título*/
-.extra-title {
-    text-align: center;
-}
-
-/*Contenido*/
-.extra-content {
-    max-width: 750px;
-    margin: auto;
-    text-align: center;
-    padding: 25px;
-    background-color: #e8edf2;
-    border-radius: 12px;
-}
-
-/*Enlace al video*/
-.extra-content a {
-    display: inline-block;
-    padding: 12px 20px;
-    background-color: #8caeae;
-    color: white;
-    border-radius: 8px;
-}
-
-
 /*
 ADAPTACIÓN A CELULARES
 */
