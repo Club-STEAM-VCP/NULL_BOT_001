@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--Encabezado de la página-->
-    <title>Nombre del Proyecto</title>
+    <title>NULL _bot</title>
 
     <!--Estilo de la página web-->
     <link rel="stylesheet" href="styles/style.css">
@@ -37,7 +37,6 @@ Footer es la base de la web.
             <a href="#04">Tutorial</a>
             <a href="#05">Galería</a>
             <a href="#06">Código</a>
-            <a href="#07">Aprendizaje</a>
             <a href="#08">Mejoras</a>
         </nav>
     </header>
@@ -51,10 +50,10 @@ Footer es la base de la web.
 
         <!--Texto que acompaña-->
         <div class="intro-text">
-            <h1>Título del proyecto</h1>
-            <p> Una breve descripción que explique que hace y que problema busca resolver</p>
-            <p> Desarrollado por: Integrantes del equipo</p>
-            <p> Fecha en formato Día / Mes / Año</p>
+            <h1>Null_bot</h1>
+            <p> Es un robot que se usa con BLUETOOTH para moverse, y usa baterias como fuente de energia. Para que se mueva, se usa una aplicación para eso.</p>
+            <p> Desarrollado por: Joao Gabriel</p>
+            <p> Fecha en formato 19 / 12 / 2026</p>
         </div>
     </section>
 
@@ -69,17 +68,21 @@ Footer es la base de la web.
         <div class="idea-grid">
             <div class="idea-card idea-origin">
                 <h3>Cómo surgió nuestra idea?</h3>
-                <p>Esta es nuestra respuesta :D</p>
+                <p>La idea surgió cuando me uní al club, y cada uno tenía un BOT, entonces quería saber como era tener y usar uno.</p>
             </div>
 
             <div class="idea-card idea-problem">
                 <h3>Qué queremos solucionar // Cambios queremos ver?</h3>
-                <p>Esta es la respuesta a la pregunta :D</p>
+                <p>¿Que puedo solucionar/cambiar? Bueno, talvez agregar unos LEDs, hacer un brazo hecho de servomotores, un sensor ultrassonico.
+            
+                </p>
             </div>
 
             <div class="idea-card idea-inspiration">
                 <h3>En qué nos inspiramos?</h3>
-                <p>Esta es nuestra respuesta :D</p>
+                <p>En un auto, los que se ven en cualquier calle, los HotWheels,  los autos pequeños. En un auto.
+
+                </p>
 
                 <img src="assets/project/ft2.jpg" alt="Imagen de inspiración">
             </div>
@@ -91,13 +94,13 @@ Footer es la base de la web.
 
         <div class="function-title">
             <p>02 - ¿Cómo funciona?</p>
-            <h2>Conozcamos nuestro proyecto</h2>
+            <h2> El robot funciona con motores, pero principalmente el ESP-32, que funciona por BLUETOOTH y es el cerebro del robot.</h2>
         </div>
 
         <!--Explicación general-->
         <div class="function-description">
             <h3>¿Qué hace nuestro proyecto?</h3>
-            <p>Expliquen con sus palabras qué hace y cómo se utiliza.</p>
+            <p>Como he dicho antes, funciona por Bluetooth, y es como un auto, se mueve hacia adelante, hacia atrás, girar a la derecha, a la izquierda, es un auto.</p>
         </div>
 
         <!--Etapas del funcionamiento-->
@@ -105,19 +108,19 @@ Footer es la base de la web.
             <div class="function-step">
                 <span>01</span>
                 <h3>Entrada</h3>
-                <p>¿Qué necesitamos para comenzar? ¿Qué información o materiales ingresan?</p>
+                <p>Para EMPEZAR, primero necesitamos: dos motores; una protoboard; una ESP-32; un PUENTE-H [de cuatro entradas]; y una base para hacerlo. COMO SE HACE: Primero, armamos la base, con 2 motores en la parte de las ruedas, despues, agregamos el prtoboard, para conectar el ESP-32 en él. Entonces, agregas unos cables al ESP-32 y los conectas al puente-h; y hablando de PUENTE-H, conectas el negativo y positivo correctamente a los motores, y despues conectas los otros extremos de los cables al puente-h. Dejas todo en su lugar perfectamente y esta listo el autito, ahora agregale baterias.</p>
             </div>
 
             <div class="function-step">
                 <span>02</span>
                 <h3>Proceso</h3>
-                <p>¿Qué sucede dentro del proyecto? ¿Cómo transforma la información o realiza su tarea?</p>
+                <p>El proceso que ocurre en el ROBOT es: el ESP-32 cuando pide para que se muevan los motores le manda esa informacion al PUENTE-H, que por su vez, hace con que los motores se muevan. Si quieres que gire a la derecha [Ej.], el ESP manda la informacion al PUENTE-H y el a los motores.</p>
             </div>
 
             <div class="function-step">
                 <span>03</span>
                 <h3>Resultado</h3>
-                <p>¿Qué obtenemos al final? ¿Qué puede hacer nuestro proyecto?</p>
+                <p>EL RESULTADO es: ¡El robot se mueve igual un auto! Y puedes cambiarle la velocidad. Y además  funciona MUY BIEN.</p>
             </div>
 
         </div>
@@ -125,52 +128,74 @@ Footer es la base de la web.
     </section>
 
 
-    <!--Sección 03 - Materiales-->
+
+    <!-- Sección 03 - Materiales -->
     <section id="03">
         <div class="materials-title">
             <p>03 - Materiales y herramientas</p>
-            <h2>¿Qué necesitamos para hacerlo?</h2>
+            <h2>COMPONENTES ELECTRÓNICOS, ESTRUCTURA DEL VEHÍCULO Y HERRAMIENTAS DE DESARROLLO.</h2>
         </div>
 
         <div class="materials-grid">
 
-            <!--Materiales físicos-->
+            <!-- Materiales físicos -->
             <div class="materials-card">
-                <h3>Materiales</h3>
-                <p>Hagan una lista de los materiales y componentes físicos que utilizaron.</p>
+                <h3>Materiales y componentes</h3>
+                <p>Elementos físicos utilizados para construir y poner en funcionamiento el vehículo.</p>
 
                 <ul>
-                    <li>Material 1</li>
-                    <li>Material 2</li>
-                    <li>Material 3</li>
+                    <li>ESP32 (microcontrolador).</li>
+                    <li>2 motores eléctricos de corriente continua (DC).</li>
+                    <li>Puente H de 4 entradas para controlar los motores.</li>
+                    <li>Base o chasis del automóvil.</li>
+                    <li>Protoboard para realizar las conexiones.</li>
+                    <li>Baterías recicladas para la alimentación.</li>
+                    <li>Cables de conexión (jumpers).</li>
                 </ul>
             </div>
 
-            <!--Herramientas digitales-->
+            <!-- Herramientas -->
+            <div class="materials-card">
+                <h3>Herramientas</h3>
+                <p>Elementos empleados durante el armado y desarrollo del proyecto.</p>
+
+                <ul>
+                    <li>Destornillador para el montaje de la estructura.</li>
+                    <li>Computadora para programar y configurar el ESP32.</li>
+                    <li>Cable USB para conectar y programar el microcontrolador.</li>
+                </ul>
+            </div>
+
+            <!-- Herramientas digitales -->
             <div class="materials-card">
                 <h3>Herramientas digitales</h3>
-                <p>¿Qué programas, plataformas o aplicaciones utilizaron?</p>
+                <p>Programas y plataformas utilizados para desarrollar el funcionamiento del vehículo.</p>
 
                 <ul>
-                    <li>Programa 1</li>
-                    <li>Programa 2</li>
-                    <li>Programa 3</li>
+                    <li>Arduino IDE para programar el ESP32.</li>
+                    <li>Lenguaje C/C++ para desarrollar el código de control.</li>
+                    <li>Monitor serie para visualizar información y comprobar el funcionamiento.</li>
                 </ul>
             </div>
 
-            <!--Recursos-->
+            <!-- Recursos -->
             <div class="materials-card">
                 <h3>Otros recursos</h3>
-                <p>¿Qué tutoriales, páginas web, libros o personas nos ayudaron?</p>
+                <p>Fuentes de información y documentación que facilitaron el desarrollo.</p>
+
+                <ul>
+                    <li>Documentación oficial de Espressif para el ESP32.</li>
+                    <li>Documentación y ejemplos de Arduino IDE.</li>
+                    <li>Diagramas de conexión y referencias técnicas de los componentes.</li>
+                </ul>
             </div>
 
-            <!--Imagen-->
+            <!-- Imagen -->
             <div class="materials-image">
-                <img src="assets/project/ft3.jpg" alt="Materiales utilizados">
+                <img src="assets/project/ft3.jpg" alt="Materiales y componentes utilizados para construir el vehículo">
             </div>
 
         </div>
-
     </section>
 
 
@@ -208,11 +233,7 @@ Footer es la base de la web.
 
             <div class="tutorial-text">
                 <h3>Comenzamos</h3>
-                <p>Describan qué hicieron primero y cómo prepararon los materiales.</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft8.jpg" alt="Primer paso del proyecto">
+                <p>Como comenzamos: Primero, armamos la base, poniendo los motores y agregando tornillos para [ARMAR LA BASE] Update 1</p>
             </div>
         </div>
 
@@ -222,11 +243,11 @@ Footer es la base de la web.
 
             <div class="tutorial-text">
                 <h3>Seguimos construyendo</h3>
-                <p>Expliquen cómo continuaron construyendo, diseñando o programando.</p>
+                <p>Seguimos construyendo... Agregamos la protoboard, la ESP-32, y agregamos algunos cables. Agregamos tambien al PUENTE-H y conectamos los motores al PUENTE-H...eso tardo como 20 minutos.</p>
             </div>
 
             <div class="tutorial-image">
-                <img src="assets/project/ft9.jpg" alt="Segundo paso del proyecto">
+    
             </div>
         </div>
 
@@ -236,11 +257,11 @@ Footer es la base de la web.
 
             <div class="tutorial-text">
                 <h3>¡Lo terminamos!</h3>
-                <p>¿Qué ajustes realizamos? ¿Cómo comprobamos que todo funcionara?</p>
+                <p>Agregamos el codigo, pegamos TODOS los componentes que estaban [VOLANDO Y NO PARADOS], pero una de los motores se movia DESCONTROLADAMENTE, pero era solo un error y se arregló usando otro codigo unos días después.</p>
             </div>
 
             <div class="tutorial-image">
-                <img src="assets/project/ft10.jpg" alt="Proyecto terminado">
+               
             </div>
         </div>
 
@@ -251,7 +272,7 @@ Footer es la base de la web.
     <section id="06">
         <div class="code-title">
             <p>06 - Código y archivos</p>
-            <h2>Detrás de nuestro proyecto</h2>
+            <h2>Codigo de ARDUINO-IDE para ESP_32</h2>
         </div>
 
         <div class="code-content">
@@ -265,15 +286,295 @@ Footer es la base de la web.
             <div class="code-example">
                 <p>Un fragmento de nuestro código:</p>
 
-                <pre><code>// Escribimos aquí un ejemplo de nuestro código
+                <pre><code>// Escribimos aquí un ejemplo de nuestro código.
 
-void setup() {
-    // Configuración inicial
-}
+ #include <SoftwareSerial.h>
+            // ============================================================
+            //  PINES
+            // ============================================================
+            // HC-05
+            #define rxPin 7      // RX del Arduino  -> TX del HC-05
+            #define txPin 8      // TX del Arduino  -> RX del HC-05
 
-void loop() {
-    // Instrucciones del proyecto
-}</code></pre>
+            // Motores (Puente H tipo L9110)
+            #define M1_FWD 10    // Motor 1 - Adelante
+            #define M1_BWD 9     // Motor 1 - Atrás
+            #define M2_FWD 6     // Motor 2 - Adelante
+            #define M2_BWD 5     // Motor 2 - Atrás
+
+            // Ultrasónico HC-SR04
+            #define TRIG_PIN 3
+            #define ECHO_PIN 11
+
+            // Sensores infrarrojos (seguidor de línea)
+            #define IR_IZQ 2     // Infrarrojo 1 (izquierdo)
+            #define IR_DER 4     // Infrarrojo 2 (derecho)
+
+            // Configurado para seguir LÍNEA NEGRA sobre superficie clara.
+            // La mayoría de los módulos tipo TCRT5000 dan LOW cuando están
+            // sobre una superficie oscura (línea negra) y HIGH sobre una
+            // superficie clara. Si notás que el robot sigue el fondo claro
+            // en vez de la línea negra, cambiá esto a HIGH.
+            #define LINEA_DETECTADA LOW
+
+            SoftwareSerial bt(rxPin, txPin);
+
+            // ============================================================
+            //  VARIABLES
+            // ============================================================
+            int velocity        = 150;   // Velocidad en modo manual (0-255)
+            const int autoSpeed  = 150;   // Velocidad en modos automáticos
+
+            char modo    = 'X';   // 'X' normal | 'Y' seguidor de línea | 'Z' obstáculos
+            char lastCmd = 'S';
+
+            // Máquina de estados del modo "detectar obstáculos"
+            int autoState             = 0;
+            unsigned long autoTimer   = 0;
+            unsigned long lastSonarTime = 0;
+            char randomTurnDir        = 'R';
+
+            // ============================================================
+            //  SETUP
+            // ============================================================
+            void setup() {
+            Serial.begin(9600);
+            bt.begin(9600);
+
+            randomSeed(analogRead(A0));
+
+            pinMode(M1_FWD, OUTPUT);
+            pinMode(M1_BWD, OUTPUT);
+            pinMode(M2_FWD, OUTPUT);
+            pinMode(M2_BWD, OUTPUT);
+
+            pinMode(TRIG_PIN, OUTPUT);
+            pinMode(ECHO_PIN, INPUT);
+
+            pinMode(IR_IZQ, INPUT);
+            pinMode(IR_DER, INPUT);
+
+            stopAll();
+            Serial.println("Sistema iniciado.");
+            }
+
+            // ============================================================
+            //  LOOP
+            // ============================================================
+            void loop() {
+            procesarBluetooth();
+
+            switch (modo) {
+                case 'Y':
+                seguidorLinea();
+                break;
+                case 'Z':
+                detectarObstaculos();
+                break;
+                default:
+                // 'X' modo normal: el movimiento lo maneja
+                // procesarBluetooth() directamente al recibir F/B/L/R/S
+                break;
+            }
+            }
+
+            // ============================================================
+            //  BLUETOOTH
+            // ============================================================
+            void procesarBluetooth() {
+            while (bt.available()) {
+                char cmd = bt.read();
+
+                if (cmd == '\n' || cmd == '\r') continue;
+                cmd = toupper(cmd);
+
+                // --- Cambio de modo ---
+                if (cmd == 'X' || cmd == 'Y' || cmd == 'Z' || cmd == 'O') {
+                cambiarModo(cmd);
+                continue;
+                }
+
+                // --- Velocidad (manda "V" seguido de un número, ej: V180) ---
+                if (cmd == 'V') {
+                velocity = constrain(bt.parseInt(), 0, 255);
+                continue;
+                }
+
+                // --- Movimiento manual (solo tiene efecto en modo normal) ---
+                if (modo == 'X' && isValidCmd(cmd)) {
+                lastCmd = cmd;
+                movimiento(cmd);
+                }
+            }
+            }
+
+            void cambiarModo(char c) {
+            // 'O' queda como alias de 'Z' (detectar obstáculos), por si tu
+            // app manda ese botón en vez de Z.
+            if (c == 'O') c = 'Z';
+
+            modo = c;
+            stopAll();
+            autoState = 0;
+            lastCmd   = 'S';
+
+            if (modo == 'X')      Serial.println("Modo: NORMAL");
+            else if (modo == 'Y') Serial.println("Modo: SEGUIDOR DE LINEA");
+            else if (modo == 'Z') Serial.println("Modo: DETECTAR OBSTACULOS");
+            }
+
+            bool isValidCmd(char c) {
+            return (c == 'F' || c == 'B' || c == 'L' || c == 'R' || c == 'S');
+            }
+
+            // ============================================================
+            //  SEGUIDOR DE LINEA
+            // ============================================================
+            // Velocidad de la rueda "de afuera" (la que sigue de largo) al corregir.
+            const int lineSpeed = autoSpeed;
+            // Velocidad de la rueda "de adentro" al corregir (más baja, pero
+            // SIN retroceder -> hace una curva suave en vez de pivotear).
+            // Probá bajar este número (incluso a 0) si sigue tirándose mucho
+            // hacia los costados, o subirlo si corrige muy brusco.
+            const int lineTurnSpeed = autoSpeed * 0.35;
+
+            void seguidorLinea() {
+            bool izq = (digitalRead(IR_IZQ) == LINEA_DETECTADA);
+            bool der = (digitalRead(IR_DER) == LINEA_DETECTADA);
+
+            // NOTA: en este modo el sentido de los motores está invertido
+            // a propósito (donde antes iba FWD ahora va BWD y viceversa),
+            // así que el robot sigue la línea moviéndose "hacia atrás".
+            if (izq && der) {
+                // derecho a velocidad plena
+                analogWrite(M1_BWD, lineSpeed);
+                analogWrite(M1_FWD, 0);
+                analogWrite(M2_BWD, lineSpeed);
+                analogWrite(M2_FWD, 0);
+            } else if (izq && !der) {
+                // se corrió a la derecha -> curva suave a la izquierda
+                analogWrite(M1_BWD, lineTurnSpeed);
+                analogWrite(M1_FWD, 0);
+                analogWrite(M2_BWD, lineSpeed);
+                analogWrite(M2_FWD, 0);
+            } else if (!izq && der) {
+                // se corrió a la izquierda -> curva suave a la derecha
+                analogWrite(M1_BWD, lineSpeed);
+                analogWrite(M1_FWD, 0);
+                analogWrite(M2_BWD, lineTurnSpeed);
+                analogWrite(M2_FWD, 0);
+            } else {
+                movimiento('S');   // perdió la línea -> se detiene
+            }
+            }
+
+            // ============================================================
+            //  DETECTAR OBSTACULOS
+            // ============================================================
+            void detectarObstaculos() {
+            unsigned long currentMillis = millis();
+
+            switch (autoState) {
+                case 0: // AVANZAR Y MEDIR
+                if (currentMillis - lastSonarTime > 60) {
+                    lastSonarTime = currentMillis;
+                    int distancia = getDistance();
+
+                    // Detección a 25 cm
+                    if (distancia > 0 && distancia <= 25) {
+                    movimiento('S');
+                    randomTurnDir = (random(0, 2) == 0) ? 'L' : 'R';
+                    autoState = 1;
+                    autoTimer = currentMillis;
+                    } else if (lastCmd != 'F') {
+                    movimiento('F');
+                    lastCmd = 'F';
+                    }
+                }
+                break;
+
+                case 1: // FRENO SECO
+                if (currentMillis - autoTimer >= 150) {
+                    movimiento('B');
+                    autoState = 2;
+                    autoTimer = currentMillis;
+                }
+                break;
+
+                case 2: // RETROCEDER
+                if (currentMillis - autoTimer >= 400) {
+                    movimiento(randomTurnDir);
+                    autoState = 3;
+                    autoTimer = currentMillis;
+                }
+                break;
+
+                case 3: // GIRAR
+                if (currentMillis - autoTimer >= 450) {
+                    movimiento('S');
+                    autoState = 4;
+                    autoTimer = currentMillis;
+                }
+                break;
+
+                case 4: // ESTABILIZAR Y REANUDAR
+                if (currentMillis - autoTimer >= 100) {
+                    autoState = 0;
+                    lastCmd = 'S';
+                }
+                break;
+            }
+            }
+
+            int getDistance() {
+            digitalWrite(TRIG_PIN, LOW);
+            delayMicroseconds(2);
+            digitalWrite(TRIG_PIN, HIGH);
+            delayMicroseconds(10);
+            digitalWrite(TRIG_PIN, LOW);
+
+            long duration = pulseIn(ECHO_PIN, HIGH, 30000);
+            if (duration == 0) return 999; // sensor colgado / sin eco
+
+            return duration * 0.034 / 2;
+            }
+
+            // ============================================================
+            //  CONTROL DE MOTORES
+            // ============================================================
+            void stopAll() {
+            analogWrite(M1_FWD, 0);
+            analogWrite(M1_BWD, 0);
+            analogWrite(M2_FWD, 0);
+            analogWrite(M2_BWD, 0);
+            }
+
+            void movimiento(char c) {
+            int vel = (modo == 'X') ? velocity : autoSpeed;
+            stopAll();
+
+            switch (c) {
+                case 'F': // Adelante
+                analogWrite(M1_FWD, vel);
+                analogWrite(M2_FWD, vel);
+                break;
+                case 'B': // Atrás
+                analogWrite(M1_BWD, vel);
+                analogWrite(M2_BWD, vel);
+                break;
+                case 'L': // Izquierda
+                analogWrite(M1_BWD, vel);
+                analogWrite(M2_FWD, vel);
+                break;
+                case 'R': // Derecha
+                analogWrite(M1_FWD, vel);
+                analogWrite(M2_BWD, vel);
+                break;
+                case 'S': // Detener
+                // stopAll() ya se ejecutó arriba
+                break;
+            }
+            }</code></pre>
             </div>
 
             <div class="code-links">
@@ -290,42 +591,22 @@ void loop() {
     </section>
 
 
-    <!--Sección 07 - Aprendizaje-->
-    <section id="07">
-        <div class="learning-title">
-            <p>07 - Lo que aprendimos</p>
-            <h2>Mucho más que un proyecto</h2>
-        </div>
-
-        <div class="learning-content">
-            <h3>¿Qué aprendimos durante esta experiencia?</h3>
-            <p>¿Qué conocimientos nuevos adquirimos? ¿Qué herramientas aprendimos a utilizar?</p>
-            <h3>¿Qué habilidades desarrollamos?</h3>
-            <p>¿Aprendimos a programar, diseñar, trabajar en equipo o resolver problemas?</p>
-            <h3>¿Qué fue lo que más nos sorprendió?</h3>
-            <p>Compartan el descubrimiento o momento que más les llamó la atención.</p>
-
-        </div>
-
-    </section>
-
-
     <!--Sección 08 - Mejoras-->
     <section id="08">
         <div class="improvements-title">
             <p>08 - Próximos desafíos</p>
-            <h2>Siempre podemos seguir mejorando</h2>
+            <h2>Talvez hacer un robot mayor, mejor y MAS DIFICIL, además de que tenga más funciones, como una mano.</h2>
         </div>
 
         <div class="improvements-grid">
             <div class="improvement-before">
-                <h3>¿Qué dificultades encontramos?</h3>
-                <p>¿Qué problemas aparecieron durante el desarrollo y cómo los resolvimos?</p>
+                <h3>¿Qué dificultades encontramos? [Que el codigo es mas dificil de armar que el robot.]</h3>
+                <p>¿Qué problemas aparecieron durante el desarrollo y cómo los resolvimos? [PROBLEMAS EN EL CODIGO, despues usamos otro y se arregló el error.]</p>
             </div>
 
             <div class="improvement-after">
                 <h3>¿Qué podemos mejorar?</h3>
-                <p>¿Qué nuevas funciones, ideas o características nos gustaría agregar?</p>
+                <p>Para mejorar, siempre hay que agregar nuevas funciones [CREO QUE LO DIJE MILES DE VECES], como un brazo, ojos que se mueven, una boca que tambien se mueve, ¨ETC¨</p>
             </div>
 
         </div>
@@ -334,13 +615,13 @@ void loop() {
 
     <!--Pie de la página-->
     <footer>
-       <p>Creado por Kiki!</p>
+       <p>Creado por Joao Gabriel</p>
 
        <!--
        IMPORTANTE, PONER LA FECHA CORRESPONDIENTE
        ASÍ CONOCEMOS LA ANTIGUEDAD DEL PROYECTO
        -->
-       <p>Diciembre 2026</p> 
+       <p>HECHO EN Diciembre 2026</p> 
     </footer>
 
     <!--JavaScript del proyecto-->

@@ -1,104 +1,156 @@
+/* Importación de fuentes futuristas */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap');
 
 /*
 ESTILOS GENERALES
 */
 
-/*Configuración de toda la página*/
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 18px;
+    background-color: #070910;
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(0, 243, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(255, 0, 255, 0.08) 0%, transparent 40%);
+    color: #e2e8f0;
+    min-height: 100vh;
 }
 
-/*Títulos*/
+/* Títulos futuristas */
 h1, h2, h3 {
     margin-top: 0;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1.5px;
+    color: #ffffff;
 }
 
-/*Párrafos*/
+h1 {
+    text-shadow: 0 0 12px rgba(0, 243, 255, 0.7);
+}
+
+h2 {
+    color: #00f3ff;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+/* Párrafos */
 p {
     line-height: 1.6;
 }
 
-/*Imágenes*/
+/* Imágenes respetando ancho y alto original */
 img {
+    width: auto;
+    height: auto;
     max-width: 100%;
     display: block;
 }
 
-/*Enlaces*/
+/* Enlaces */
 a {
     text-decoration: none;
+    color: #00f3ff;
+    transition: all 0.3s ease;
 }
-
 
 /*
 ENCABEZADO
 */
 
 header {
-    background-color: white;
+    background-color: rgba(10, 14, 24, 0.95);
+    border-bottom: 1px solid #00f3ff;
+    box-shadow: 0 4px 20px rgba(0, 243, 255, 0.2);
 
-    /*Distribución de elementos*/
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-    /*Espaciado*/
-    padding: 15px;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
 }
 
-/*Imagen del logo*/
+/* Imagen del logo */
 header img {
-    width: 65px;
-    height: auto;
+    max-height: 65px;
+    width: auto;
+    filter: drop-shadow(0 0 8px rgba(0, 243, 255, 0.6));
 }
 
-/*Navegación*/
+/* Navegación */
 nav {
     display: flex;
     align-items: center;
     gap: 25px;
 }
 
-/*Enlaces del navegador*/
+/* Enlaces del navegador */
 nav a {
-    color: blue;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: #e2e8f0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 6px 10px;
+    border-radius: 6px;
 }
 
+nav a:hover {
+    color: #00f3ff;
+    text-shadow: 0 0 10px #00f3ff;
+    background-color: rgba(0, 243, 255, 0.1);
+}
 
 /*
 PIE DE PÁGINA
 */
 
 footer {
-    background-color: white;
-    color: pink;
+    background-color: #0a0e18;
+    color: #ff00ff;
+    text-shadow: 0 0 8px rgba(255, 0, 255, 0.5);
     text-align: center;
     padding: 25px;
+    border-top: 1px solid #ff00ff;
+    box-shadow: 0 -4px 20px rgba(255, 0, 255, 0.15);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
 }
-
 
 /*
 ESTILOS GENERALES DE LAS SECCIONES
 */
 
-/*Espaciado general*/
 section {
-    padding: 40px;
+    padding: 50px 40px;
+    max-width: 1200px;
+    margin: auto;
 }
 
-/*Títulos de las secciones*/
 section h2 {
     margin-bottom: 20px;
 }
 
-/*Listas*/
+/* Listas */
 ul {
     padding-left: 20px;
     line-height: 1.8;
 }
 
-/*Fragmentos de código*/
+li::marker {
+    color: #00f3ff;
+}
+
+/* Fragmentos de código */
 pre {
     overflow-x: auto;
     padding: 20px;
@@ -106,5 +158,5 @@ pre {
 }
 
 code {
-    font-family: monospace;
+    font-family: 'Courier New', monospace;
 }
